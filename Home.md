@@ -12,11 +12,11 @@ To avoid confusion, this installation is specifically for contributors to the te
 
 Installation for developers who want to simply use the tool should be different, and ideally simply:
 
-      `sudo apt install whonix-debian-ats`
+`sudo apt install whonix-debian-ats`
 
 However, to contribute, we will need to download dependencies. In the future, even this could be simplified to:
 
-      `sudo apt install whonix-debian-ats-dev`
+`sudo apt install whonix-debian-ats-dev`
 
 As of writing, manual installation is required.
 
@@ -24,7 +24,7 @@ As of writing, manual installation is required.
 
 from stock Whonix, first we grab dependencies
 
-      `sudo apt install python-pip`
+`sudo apt install python-pip`
 
 then,
 
