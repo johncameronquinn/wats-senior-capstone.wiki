@@ -22,12 +22,8 @@ As of writing, manual installation is required.
 
 ### Manual Installation
 
-from stock Whonix, first we grab dependencies
+from stock Whonix, first make sure you're up-to-date, then,
 
-`sudo apt install python-pip`
-
-then,
-
-`pip install behave`
+`sudo apt install python3-behave`
 
 _(unfinished)_
