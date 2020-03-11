@@ -26,7 +26,7 @@ from stock Whonix, first make sure you're up-to-date, then,
 
 `sudo apt install python3-behave`
 
-`sudo apt install python-dogtail' 
+`sudo apt install python-dogtail` 
 
 set up your git repository, current functionality works with merely setting it up in the home directory (does this matter?)
 
