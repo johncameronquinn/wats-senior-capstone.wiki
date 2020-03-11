@@ -22,29 +22,26 @@ As of writing, manual installation is required.
 
 ### Manual Installation
 
-make sure python 3 is installed, our team is using python 3.6 .
+make sure python 3 is installed, our team is using python 3.7.3 .
 
 `python3 --version`
 
-`sudo apt-get install python3.6`
+`sudo apt-get install python3`
 
 from stock Whonix, first make sure you're up-to-date, then,
 
-`sudo apt install python3-behave`
+`sudo apt-get install behave`
 
-`sudo apt install python-dogtail` 
+`sudo apt-get install python3-pip`
+
+`sudo apt-get install python3-pyatspi`
+
+`pip3 install dogtail` 
 
 `sudo apt-get install accerciser`
 
 set up your git repository, current functionality works with merely setting it up in the home directory (does this matter?)
 
-`git init`
+`git clone https://github.com/johncameronquinn/wats-senior-capstone.git`
 
-`git remote add origin 'https://github.com/johncameronquinn/wats-senior-capstone.git'`
-
-`git checkout master`
-
-`git pull`
-
-
-_(unfinished)_
+`git checkout <branch>`
