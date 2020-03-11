@@ -22,6 +22,12 @@ As of writing, manual installation is required.
 
 ### Manual Installation
 
+make sure python 3 is installed, our team is using python 3.6 .
+
+`python3 --version`
+
+`sudo apt-get install python3.6`
+
 from stock Whonix, first make sure you're up-to-date, then,
 
 `sudo apt install python3-behave`
