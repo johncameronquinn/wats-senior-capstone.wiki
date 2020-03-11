@@ -1,5 +1,8 @@
 # Important Dates:
 
 ## March 10:
-#### Prototype Implemented:
-* Tutorial.feature 
+### Prototype Implemented:
+#### Behave Features:
+* tutorial.feature 
+* helloworld.feature
+* terminalapplications.feature
