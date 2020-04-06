@@ -30,7 +30,7 @@ make sure python 3 is installed, our team is using python 3.7.3 .
 
 from stock Whonix, first make sure you're up-to-date, then,
 
-`sudo apt-get install behave`
+`sudo apt-get install python3-behave`
 
 `sudo apt-get install python3-pip`
 
